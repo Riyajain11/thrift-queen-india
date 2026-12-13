@@ -1,0 +1,394 @@
+@import "tailwindcss";
+:root {
+  font:
+    16px/1.55 "DM Sans Variable",
+    sans-serif;
+  color: #261e1b;
+  background: #fffcf8;
+  --rose: #995462;
+  --line: #dfd4cb;
+}
+.wrap {
+  width: 88%;
+  max-width: 1380px;
+  margin: auto;
+}
+header .wrap {
+  height: 92px;
+}
+header {
+  border-bottom: 1px solid #24100a12;
+}
+.logo,
+h1,
+h2,
+h3 {
+  font:
+    500 2.6rem/1.18 "Bodoni Moda",
+    Georgia,
+    serif;
+  letter-spacing: -0.055em;
+}
+.logo {
+  font-size: 31px;
+  text-align: center;
+  line-height: 1.1;
+}
+.logo span {
+  display: block;
+  font: 600 10px "DM Sans Variable";
+  text-transform: uppercase;
+  letter-spacing: 0.52em;
+  margin: 5px 0 0 0.52em;
+}
+nav {
+  gap: 3vw;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  font-size: 15px;
+  font-weight: 500;
+}
+nav a {
+  padding: 9px 0;
+}
+[aria-current] {
+  box-shadow: 0 1px var(--rose);
+  color: var(--rose);
+}
+button,
+select {
+  cursor: pointer;
+}
+a,
+button {
+  transition:
+    color 0.2s,
+    background 0.2s;
+}
+a:hover,
+button:hover {
+  color: var(--rose);
+}
+header svg {
+  stroke-width: 1.6;
+}
+header button {
+  min-height: 44px;
+}
+header div a:not(.logo, nav a) {
+  display: grid;
+  place-items: center;
+  min-height: 44px;
+}
+sup {
+  position: absolute;
+  right: -9px;
+  top: 2px;
+  background: #914a58;
+  color: white;
+  padding: 5px;
+  border-radius: 50%;
+  line-height: 1;
+}
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: linear-gradient(110deg, #f8ede7, #f3dfda);
+}
+.copy {
+  align-self: center;
+  padding: 5vw 1vw 5vw max(6vw, calc(50vw - 690px));
+}
+.tag {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.19em;
+  text-transform: uppercase;
+  color: #874656;
+}
+.tag i {
+  width: 43px;
+  height: 1px;
+  background: currentColor;
+}
+h1 {
+  font-size: clamp(44px, 5vw, 84px);
+  margin-bottom: 32px;
+}
+.hero h1 {
+  font-size: min(6.3vw, 102px);
+  line-height: 1.1;
+  margin: 24px 0;
+}
+em {
+  color: var(--rose);
+}
+.copy p {
+  max-width: 365px;
+  font-size: clamp(16px, 1.28vw, 20px);
+  color: #584944;
+  margin-bottom: 30px;
+}
+.btn {
+  background: #261f1d;
+  color: white;
+  display: inline-flex;
+  align-items: center;
+  gap: 24px;
+  padding: 16px 28px;
+  font-weight: 500;
+  border-radius: 3px;
+}
+.btn:hover {
+  background: #824653;
+  color: white;
+}
+figure {
+  position: relative;
+  min-height: min(42vw, 690px);
+}
+figure img,
+.picture img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+figcaption {
+  position: absolute;
+  bottom: 16px;
+  right: 18px;
+  color: white;
+  background: #221912a8;
+  padding: 5px 11px;
+  font-size: 11px;
+  border-radius: 2px;
+}
+.budget {
+  background: #faf3ed;
+  border-bottom: 1px solid var(--line);
+}
+.budget .wrap {
+  display: flex;
+  align-items: center;
+  gap: 4vw;
+  padding: 38px 0;
+}
+.budget h2,
+h3 {
+  font-size: clamp(26px, 2.25vw, 38px);
+}
+.budget a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.2vw;
+  border: 1px solid #bba29b;
+  padding: 14px 2px;
+  border-radius: 50px;
+  font-weight: 500;
+}
+.budget a:hover {
+  background: #f0d9d8;
+}
+.blockpage {
+  padding: 64px 0 94px;
+  min-height: 65vh;
+}
+.note,
+small {
+  color: #6b5c55;
+  font-size: 13px;
+  display: block;
+}
+.note {
+  margin: 15px 0 26px;
+}
+.picture {
+  background: #eee7df;
+  position: relative;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 15px;
+  aspect-ratio: 1/1;
+}
+.picture button {
+  position: absolute;
+  right: 14px;
+  top: 14px;
+  background: white;
+  border-radius: 50%;
+  padding: 11px;
+  color: #894452;
+}
+.info {
+  padding: 24px 0;
+}
+.info h3 {
+  margin: 9px 0;
+}
+.price {
+  font-size: 22px;
+  font-weight: 600;
+  margin: 16px 0;
+}
+s,
+b {
+  font-size: 15px;
+  margin-left: 8px;
+}
+s {
+  color: #736661;
+  font-weight: 400;
+}
+b {
+  color: #904657;
+}
+.info small {
+  margin-top: 12px;
+}
+.single article {
+  display: grid;
+  grid-template-columns: minmax(280px, 38%) minmax(0, 450px);
+  align-items: center;
+  gap: 5vw;
+}
+.filters > * {
+  min-width: 0;
+  border: 1px solid #bcaaa1;
+  padding: 13px 9px;
+  background: white;
+}
+.filters {
+  margin-bottom: 20px;
+}
+.look {
+  border-top: 1px solid var(--line);
+  margin-top: 24px;
+  padding: 28px 0 8px;
+}
+.look p,
+.prose p {
+  margin: 12px 0;
+  color: #564741;
+}
+.prose {
+  max-width: 680px;
+  font-size: 18px;
+}
+.prose p {
+  margin-bottom: 28px;
+}
+footer {
+  background: #f6e8e3;
+  padding: 56px 0;
+  font-size: 14px;
+}
+:focus-visible {
+  outline: 3px solid #a64f6b;
+  outline-offset: 3px;
+}
+@media (max-width: 1000px) {
+  .budget .wrap {
+    display: block;
+  }
+  .budget h2 {
+    margin-bottom: 20px;
+  }
+  .logo {
+    font-size: 24px;
+  }
+  nav {
+    left: 54%;
+    gap: 2vw;
+  }
+  .copy {
+    padding-left: 5vw;
+  }
+}
+@media (max-width: 767px) {
+  header .wrap {
+    height: 74px;
+    width: 92%;
+  }
+  header .logo {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    white-space: nowrap;
+    font-size: 22px;
+  }
+  .logo span {
+    font-size: 9px;
+  }
+  header svg {
+    width: 21px;
+  }
+  nav {
+    top: 100%;
+    left: -5%;
+    width: 110%;
+    transform: none;
+    background: #fffcf8;
+    padding: 16px 9%;
+    flex-direction: column;
+    z-index: 5;
+    align-items: start;
+  }
+  .hero,
+  .single article {
+    display: block;
+  }
+  .copy {
+    padding: 38px 6%;
+  }
+  .hero h1 {
+    font-size: min(12.4vw, 74px);
+    margin: 16px 0;
+  }
+  .copy p {
+    margin-bottom: 22px;
+  }
+  figure {
+    height: min(82vw, 475px);
+  }
+  .budget .wrap {
+    padding: 28px 0;
+  }
+  .budget a {
+    font-size: 14px;
+    gap: 9px;
+  }
+  h2 {
+    font-size: clamp(27px, 7.6vw, 39px);
+  }
+  .blockpage {
+    padding: 40px 0;
+  }
+  .btn {
+    padding: 14px 22px;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .copy {
+    animation: enter 0.5s ease-out;
+  }
+  @keyframes enter {
+    from {
+      opacity: 0.3;
+      transform: translateY(7px);
+    }
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}

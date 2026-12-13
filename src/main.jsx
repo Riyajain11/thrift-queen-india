@@ -1,0 +1,10 @@
+import { createRoot, hydrateRoot } from "react-dom/client";
+import App from "./App";
+import "@fontsource-variable/dm-sans/wght.css";
+import "@fontsource/bodoni-moda/latin-500.css";
+import "@fontsource/bodoni-moda/latin-500-italic.css";
+import "./style.css";
+const root = document.querySelector("#root");
+const app = <App path={location.pathname.replace(/\/$/, "") || "/"} />;
+if (root.children.length) hydrateRoot(root, app);
+else createRoot(root).render(app);

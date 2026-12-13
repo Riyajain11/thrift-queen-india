@@ -1,0 +1,45 @@
+{
+  "name": "thrift-queen-india",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.js",
+    "dev": "vite",
+    "build": "vite build && vite build --ssr src/App.jsx --outDir .ssr && node generate.js",
+    "preview": "vite preview",
+    "lint": "eslint .",
+    "prebuild": "node validate.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Riyajain11/thrift-queen-india.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "UNLICENSED",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Riyajain11/thrift-queen-india/issues"
+  },
+  "homepage": "https://github.com/Riyajain11/thrift-queen-india#readme",
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "^5.3.1",
+    "@fontsource/bodoni-moda": "^5.3.1",
+    "lucide-react": "^1.91.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.5",
+    "@tailwindcss/vite": "^4.3.5",
+    "@vitejs/plugin-react": "^6.3.1",
+    "eslint": "^9.39.5",
+    "eslint-plugin-react": "^7.37.5",
+    "globals": "^17.15.0",
+    "playwright": "^1.66.0",
+    "prettier": "^3.10.2",
+    "tailwindcss": "^4.3.5",
+    "vite": "^8.4.2"
+  }
+}
