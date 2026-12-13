@@ -1,5 +1,7 @@
 # Thrift Queen India
 
+[Mobile homepage](docs/mobile.jpg) · [Desktop homepage](docs/desktop.jpg) · [Shop](docs/shop.jpg) · [Outfits](docs/looks.jpg)
+
 A static, mobile-first affiliate catalogue for Instagram and Pinterest. React, Vite, Tailwind and Lucide run without a backend, paid services or runtime API keys. Fonts ship locally via Fontsource.
 
 ## Run locally
