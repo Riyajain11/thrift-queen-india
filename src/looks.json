@@ -1,27 +1,51 @@
 [
   {
     "name": "College Streetwear",
-    "tip": "Balance an oversized tee with straight denim and a compact shoulder bag.",
-    "ids": []
+    "tip": "Pair a graphic tee with grey cargo jeans and white sneakers.",
+    "ids": [
+      "35451365",
+      "grey-cargo",
+      "black-bag",
+      "white-sneakers",
+      "oval-sunglasses"
+    ]
   },
   {
     "name": "Old Money Aesthetic",
-    "tip": "Pair ivory trousers with a crisp blue shirt and a slim belt.",
-    "ids": []
+    "tip": "Style beige trousers with a blue shirt and gold-toned hoops.",
+    "ids": [
+      "beige-trousers",
+      "blue-shirt",
+      "gold-hoops",
+      "black-bag"
+    ]
   },
   {
     "name": "Winter College Outfits",
-    "tip": "Layer a knit vest over a long-sleeve tee for chilly lecture halls.",
-    "ids": []
+    "tip": "Start with a long-sleeve cotton top and jeans; add your own warm layer.",
+    "ids": [
+      "white-top",
+      "grey-cargo",
+      "white-sneakers"
+    ]
   },
   {
     "name": "Capsule Wardrobe",
-    "tip": "Start with two neutral tops that both work with your favourite jeans.",
-    "ids": []
+    "tip": "Mix neutral tops and trousers with a blue shirt.",
+    "ids": [
+      "white-top",
+      "beige-trousers",
+      "blue-shirt"
+    ]
   },
   {
     "name": "Everyday Casual",
-    "tip": "Try a tucked tank, loose trousers and flat sandals.",
-    "ids": []
+    "tip": "Pair a white top with grey jeans and a shoulder bag.",
+    "ids": [
+      "white-top",
+      "grey-cargo",
+      "black-bag",
+      "white-sneakers"
+    ]
   }
 ]
