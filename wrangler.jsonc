@@ -1,0 +1,9 @@
+{
+  "name": "thrift-queen-india",
+  "compatibility_date": "2026-01-01",
+  "assets": {
+    "directory": "./dist",
+    "html_handling": "drop-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}

@@ -5,7 +5,7 @@ import App from "./.ssr/App.js";
 const base = new URL(
   process.env.SITE_URL ||
     process.env.CF_PAGES_URL ||
-    "https://thrift-queen-india.pages.dev",
+    "https://thrift-queen-india.jainriya5454.workers.dev",
 ).origin;
 const template = readFileSync("dist/index.html", "utf8");
 const pages = {

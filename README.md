@@ -34,10 +34,14 @@ Alternatively skip browser installation and use CHROME=/usr/bin/chromium npm tes
 5. Edit src/looks.json independently. Each entry has a unique name, a styling tip and an ids array of product ID strings in display order. Leave ids empty for Coming soon or include at least two distinct live IDs. The first three looks appear on the homepage. Remove retired IDs from every look before deleting products.
 6. Run the checks above, review changes, commit and push. Build validation rejects invalid dates, missing images, duplicate IDs and broken references. Prices and stock do not refresh automatically. Recheck listings frequently and remove stale offers.
 
+## Deploy with the existing Cloudflare Worker
+
+Keep main as the production branch, use `npm run build` and deploy with `npx wrangler deploy`. The root wrangler.jsonc serves dist directly with extensionless routes and the generated 404 page. Check locally with `npx wrangler deploy --dry-run` after building. Set SITE_URL in build variables if the production origin differs from https://thrift-queen-india.jainriya5454.workers.dev. The Pages instructions below are an alternative.
+
 ## Deploy on Cloudflare Pages
 
 1. In Cloudflare Workers & Pages create a Pages project using Git integration. Connect GitHub, grant access to Riyajain11/thrift-queen-india and select main for production. Use the free plan, repository root and no Functions.
-2. Set build command `npm run build`, output directory `dist`, and NODE_VERSION to 24. Set SITE_URL to the actual public HTTPS origin without a path. If unknown, deploy once, copy the assigned production origin and rebuild with SITE_URL set. The generator falls back to CF_PAGES_URL and then https://thrift-queen-india.pages.dev, which is an unconfirmed default. Update SITE_URL when changing domains.
+2. Set build command `npm run build`, output directory `dist`, and NODE_VERSION to 24. Set SITE_URL to the actual public HTTPS origin without a path. If unknown, deploy once, copy the assigned production origin and rebuild with SITE_URL set. The generator falls back to CF_PAGES_URL and then the default Worker URL. Update SITE_URL when changing domains.
 3. Verify /shop, /looks, /saved, /about, /disclosure and /privacy on direct refresh. Check /robots.txt, /sitemap.xml, canonical URLs, social preview and the 404 response. Cloudflare Pages serves extensionless HTML automatically. Keep 404.html and avoid a catch-all rewrite.
 4. Production branch pushes rebuild the catalogue. Review preview deployments before merging future changes. Revert a bad commit or roll back in Pages if needed.
 
