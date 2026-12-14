@@ -6,7 +6,6 @@ import {
   ArrowUpRight,
   Menu,
   X,
-  Shirt,
   BookOpen,
 } from "lucide-react";
 import products from "./products.json";
@@ -138,6 +137,11 @@ function Budgets() {
     </section>
   );
 }
+
+const productIllustrations = {"35451365":"<path d=\"M95 48 60 60 25 112 65 137 83 113 83 220 217 220 217 113 235 137 275 112 240 60 205 48 Q150 95 95 48Z\" fill=\"#29282b\"/><path d=\"m112 115 38-23 38 23-38 45z\" fill=\"#c6b7a1\"/>","grey-cargo":"<path d=\"M85 30H215L235 260H157L150 120 143 260H65Z\" fill=\"#77777b\"/><path d=\"M85 100h48v58H80zM167 100h48l5 58h-53z\" fill=\"#99999b\" stroke=\"#555\"/>","black-bag":"<path d=\"M85 125Q70 12 150 22Q230 12 215 125\" fill=\"none\" stroke=\"#292629\" stroke-width=\"12\"/><rect x=\"48\" y=\"112\" width=\"204\" height=\"125\" rx=\"35\" fill=\"#292629\"/><rect x=\"136\" y=\"143\" width=\"28\" height=\"12\" rx=\"3\" fill=\"#c5a36b\"/>","white-sneakers":"<path d=\"M30 170Q80 170 95 105L145 115 165 150 260 180Q280 200 260 220H35Q15 200 30 170Z\" fill=\"#fff\" stroke=\"#b5ada5\" stroke-width=\"3\"/><path d=\"M35 200H265M108 130l45 8m-52 8 55 8m-62 8 65 8\" stroke=\"#b5ada5\" stroke-width=\"4\" fill=\"none\"/>","oval-sunglasses":"<path d=\"M30 120 5 85M270 120l25-35M126 135q24-25 48 0\" stroke=\"#ad874b\" stroke-width=\"7\" fill=\"none\"/><ellipse cx=\"80\" cy=\"140\" rx=\"52\" ry=\"36\" fill=\"#292629\" stroke=\"#ad874b\" stroke-width=\"6\"/><ellipse cx=\"220\" cy=\"140\" rx=\"52\" ry=\"36\" fill=\"#292629\" stroke=\"#ad874b\" stroke-width=\"6\"/>","white-top":"<path d=\"M95 55 60 65 22 220 65 230 95 115 95 195H205V115L235 230 278 220 240 65 205 55Q175 48 150 95Q125 48 95 55Z\" fill=\"#fffdf8\" stroke=\"#c5b8a8\" stroke-width=\"3\"/><path d=\"M115 105v85m15-85v85m40-85v85m15-85v85\" stroke=\"#e4ddd4\" stroke-width=\"3\"/>","beige-trousers":"<path d=\"M85 30H215L245 260H160L150 105 140 260H55Z\" fill=\"#c9ae89\"/><path d=\"M85 50H215M115 60 95 245M185 60l20 185\" stroke=\"#a78b66\" stroke-width=\"3\" fill=\"none\"/>","blue-shirt":"<path d=\"M95 50 45 70 20 150 65 170 85 125 85 205H215V125L235 170 280 150 255 70 205 50Z\" fill=\"#8da9cf\"/><path d=\"m95 50 55 40 55-40-25 65-30-25-30 25z\" fill=\"#c1d1e5\"/><path d=\"M150 90V205\" stroke=\"#627fa8\" stroke-width=\"3\"/>","gold-hoops":"<g fill=\"none\" stroke=\"#b58b3c\" stroke-width=\"15\"><ellipse cx=\"90\" cy=\"145\" rx=\"45\" ry=\"65\"/><ellipse cx=\"210\" cy=\"145\" rx=\"45\" ry=\"65\"/></g><g fill=\"none\" stroke=\"#f2d799\" stroke-width=\"4\"><ellipse cx=\"90\" cy=\"145\" rx=\"45\" ry=\"65\"/><ellipse cx=\"210\" cy=\"145\" rx=\"45\" ry=\"65\"/></g>"};
+function ProductIllustration({ product }) {
+  return <div className="relative w-full h-full flex items-center justify-center bg-[#f3e9dc]"><svg viewBox="0 0 300 290" role="img" aria-label={product.colour + " fashion illustration, not a product photo"} className="w-full h-full" dangerouslySetInnerHTML={{__html: productIllustrations[product.id] || ""}} /><small className="absolute bottom-2 left-2 bg-white/90 px-2 py-1">Illustration · actual product may differ</small></div>;
+}
 function Grid({ items, saved, change }) {
   return (
     <>
@@ -162,10 +166,7 @@ function Grid({ items, saved, change }) {
                   alt={p.colour + " " + p.name}
                 />
               ) : (
-                <>
-                  <Shirt size={110} strokeWidth={1} fill="#302b29" />
-                  <small>Illustration only</small>
-                </>
+                <ProductIllustration product={p} />
               )}
               <button
                 aria-label={"Save " + p.name}
@@ -354,7 +355,7 @@ const pages = {
       </p>
       <p>
         Some outfit inspiration is AI-generated and may differ from linked
-        products. Illustrations are placeholders. Check photos, sizing, prices,
+        products. Original vector illustrations represent general styles, not actual retailer photographs. Check photos, sizing, prices,
         stock and return terms on the retailer’s site before ordering.
       </p>
     </>
