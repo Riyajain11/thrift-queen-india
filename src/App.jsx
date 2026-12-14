@@ -7,6 +7,7 @@ import {
   Menu,
   X,
   Shirt,
+  BookOpen,
 } from "lucide-react";
 import products from "./products.json";
 import looks from "./looks.json";
@@ -16,6 +17,7 @@ const nav = {
   "/": "Home",
   "/shop": "Shop All",
   "/looks": "Shop the Look",
+  "/#guide": "Style Guide",
   "/about": "About",
 };
 const money = (n) => "₹" + n.toLocaleString("en-IN");
@@ -92,6 +94,31 @@ function Hero() {
         />
         <figcaption>AI styling inspiration</figcaption>
       </figure>
+    </section>
+  );
+}
+function Guide() {
+  return (
+    <section id="guide" className="wrap my-12 scroll-mt-24">
+      <div className="grid md:grid-cols-2 gap-8 items-center border rounded-2xl p-6 md:p-12">
+        <div className="bg-[#eee5dc] rounded-xl p-8 text-center">
+          <BookOpen className="mx-auto mb-5" size={48} strokeWidth={1} />
+          <div className="tag">College Glow-Up Series</div>
+          <h2 className="my-4">From Basic to Chic 2.0</h2>
+          <p>The College Outfit Upgrade Guide</p>
+          <p className="mt-4">24-page digital PDF</p>
+        </div>
+        <div>
+          <div className="tag">Digital style guide</div>
+          <h2 className="my-3">Style more. Spend less.</h2>
+          <p>Build everyday college outfits with a complete seven-day planner, 15 outfit combinations, colour ideas and a printable wardrobe checklist.</p>
+          <div className="price my-5">₹149</div>
+          <a className="btn" href="https://jainriya.gumroad.com/l/college-outfit-guide" target="_blank" rel="noopener noreferrer">
+            Get the guide on Gumroad <ArrowUpRight size={18} />
+          </a>
+          <p className="note">Digital download. Payment and delivery are handled by Gumroad. Check final price at checkout.</p>
+        </div>
+      </div>
     </section>
   );
 }
@@ -344,7 +371,7 @@ const pages = {
         Our hosting provider may process IP addresses and request logs to
         deliver and protect the site. Affiliate networks and retailers may use
         cookies or similar tracking to attribute purchases after a click.
-        Retailers and social platforms apply their own privacy policies when you
+        Gumroad, retailers and social platforms apply their own privacy policies when you
         visit them.
       </p>
       <p>For questions, message us on Instagram using the link below.</p>
@@ -390,6 +417,7 @@ export default function App({ path }) {
         {path === "/" ? (
           <>
             <Hero />
+            <Guide />
             <Budgets />
             <div className="wrap blockpage">
               <Title url="/shop">Trending finds</Title>
