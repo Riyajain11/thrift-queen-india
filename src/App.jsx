@@ -160,11 +160,7 @@ function Grid({ items, saved, change }) {
           <article key={p.id}>
             <div className="picture">
               {p.image ? (
-                <img
-                  loading="lazy"
-                  src={p.image}
-                  alt={p.colour + " " + p.name}
-                />
+                <><img loading="lazy" src={p.image} alt={p.colour + " styling illustration, not actual product photo"} /><small>AI styling illustration · actual product may differ</small></>
               ) : (
                 <ProductIllustration product={p} />
               )}
@@ -355,7 +351,7 @@ const pages = {
       </p>
       <p>
         Some outfit inspiration is AI-generated and may differ from linked
-        products. Original vector illustrations represent general styles, not actual retailer photographs. Check photos, sizing, prices,
+        products. AI-generated illustrations represent general styles, not actual retailer photographs. Check photos, sizing, prices,
         stock and return terms on the retailer’s site before ordering.
       </p>
     </>
