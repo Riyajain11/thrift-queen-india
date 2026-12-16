@@ -371,7 +371,12 @@ const pages = {
         Gumroad, retailers and social platforms apply their own privacy policies when you
         visit them.
       </p>
-      <p>For questions, message us on Instagram using the link below.</p>
+      <h2>Social Media Automation Hub — Pinterest API</h2>
+      <p>Updated 16 December 2026. Thrift Queen India operates this internal tool for its own Pinterest business account. It is not offered to third-party users. API integration is currently under development and live publishing is disabled until authorization and testing are complete.</p>
+      <p>Once authorized, the tool is intended to access our own account and board identifiers, Pin content and identifiers, publishing status and aggregate performance metrics. It uses this information only to schedule and publish approved content, prevent duplicate posts, troubleshoot failures and measure our own content performance. It does not seek access to other users' private boards, messages or personal profiles.</p>
+      <p>API credentials will be stored in restricted GitHub Secrets, not in public code. Approved content and necessary publication records will be kept in restricted project storage. Pinterest and GitHub process information as necessary to provide their services. We do not sell Pinterest API data or use it for advertising profiles.</p>
+      <p>Our intended retention practice is to keep API-derived records only while needed for publishing, reporting or troubleshooting, review them regularly and delete unnecessary records. If authorization is revoked, we will stop API access and remove stored credentials and API-derived data that is no longer required, subject to applicable legal obligations. Account owners can revoke access through Pinterest account settings.</p>
+      <p>For privacy questions or deletion requests, contact Thrift Queen India through <a href="https://www.instagram.com/thriftqueenindia16/">our Instagram account</a> or <a href="https://www.pinterest.com/jainriya0732/">our Pinterest profile</a>.</p>
     </>
   ),
 };
